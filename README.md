@@ -1,211 +1,72 @@
-# Hi, I'm Hema Chandra! 
+# Hemachandra Pinjala | Software Developer | AI/ML & Full-Stack Engineering
 
-### AI/ML Intern | Full-Stack Developer | Software Engineer
+B.Tech Computer Science and Engineering undergraduate at **Amrita Vishwa Vidyapeetham, Coimbatore** (graduating **2028**).
 
-🎓 Computer Science and Engineering Undergraduate at **Amrita Vishwa Vidyapeetham, Coimbatore**.
+I build full-stack web applications, backend APIs, cross-platform mobile apps, and applied AI/ML tools — with a strong focus on clean architecture, algorithmic foundations, and verifiable software. Currently seeking **Summer 2027 Software Development / AI-ML internships** and preparing for **2028 graduate roles**.
 
-I am a passionate Computer Science undergraduate focused on building intelligent, scalable, and user-centric software solutions. I enjoy transforming real-world challenges into practical applications through software engineering, full-stack development, and Artificial Intelligence.
-
-Currently exploring **Machine Learning, Agentic AI, Full-Stack Development, and System Design**, while continuously strengthening my problem-solving and development skills.
-
-- 🚀 AI/ML Intern — Infosys Springboard Internship 7.0
-- 💻 Interested in Full-Stack Development and Artificial Intelligence
-- 🧠 Practicing Data Structures, Algorithms, and Problem Solving
-- 🛠️ Building real-world web, mobile, and AI-powered applications
-- 🎯 Focused on continuous learning and software engineering excellence
+[Portfolio](https://hemu1196.github.io/hem-portfolio/) · [LinkedIn](https://www.linkedin.com/in/hemachandra-pinjala/) · [Email](mailto:hemachandra1196@gmail.com)
 
 ---
 
-## 🌐 Connect With Me
+## Experience
 
-<p align="left">
-  <a href="https://github.com/hemu1196">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://linkedin.com/in/hema-chandra-88882033b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://hemu1196.github.io/hem-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="mailto:pinjalahemachandra469@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+- **AI/ML Intern — Infosys Springboard Virtual Internship 7.0** *(July 2026, 8 weeks)*  
+  Led integration on *Agentic AI Safety Monitoring with Construction Risk Analytics*, combining Python/OpenCV PPE compliance checks, Streamlit risk analytics, FastAPI microservices, React 19/TypeScript dashboards, and an Unreal Engine 5.3+ digital twin.
+- **Web Development Intern — FutureEx.ai (in association with LaunchED Global)**  
+  Built responsive web interfaces and practiced frontend debugging, Git workflows, and collaborative web development.
 
 ---
 
-## 💼 Experience
+## Selected Projects
 
-### 🚀 AI/ML Intern — Infosys Springboard Internship 7.0
+| Project | What It Does | Core Stack | Links |
+|---|---|---|---|
+| **[FraudShield](https://github.com/hemu1196/FraudShield)** | Real-time transaction fraud monitoring with 12+ custom Java DSA evaluators, risk scoring, Kafka ingestion, and a React/Cytoscape analyst UI. | Java 21, Spring Boot 3.3.5, Kafka, Redis, PostgreSQL 16, React 18/TS, Docker | [Live Demo](https://fraudshield-topaz.vercel.app/login) · [Source](https://github.com/hemu1196/FraudShield) |
+| **[creator-ai-studio](https://github.com/hemu1196/creator-ai-studio)** | Local-first video editor & Shorts generator with offline Whisper transcription (English, Telugu, Hindi), shaped captions, watermarks, and 118+ backend tests. | Next.js, FastAPI, SQLite, OpenAI Whisper, FFmpeg | [Source](https://github.com/hemu1196/creator-ai-studio) |
+| **[LifeLink](https://github.com/hemu1196/LifeLink)** | Four-role blood donor, hospital, blood bank, and admin coordination platform with Argon2id auth, component compatibility checks, and Leaflet maps. | FastAPI, SQLAlchemy 2.0, Alembic, PostgreSQL 16, React 18, Playwright | [Live Demo](https://lifelink-theta-sand.vercel.app) · [Source](https://github.com/hemu1196/LifeLink) |
+| **[Agentic-AI-Safety-Monitoring](https://github.com/hemu1196/Agentic-AI-Safety-Monitoring)** | Multi-tier construction safety monitoring hub bridging OpenCV PPE checks, FastAPI, React 19, Streamlit ML, and an Unreal Engine 5.3+ digital twin. | React 19, TypeScript, FastAPI, Python, OpenCV, Streamlit, Unreal 5.3+ | [Live Demo](https://agentic-ai-safety-monitoring.vercel.app) · [Source](https://github.com/hemu1196/Agentic-AI-Safety-Monitoring) |
+| **[MedGuard](https://github.com/hemu1196/MedGuard)** | Cross-platform healthcare & emergency assistance app with GridFS medical vault, Overpass hospital discovery, exact medicine alarms, and Gemini 1.5 Flash triage. | Flutter, Dart, Node.js, Express, MongoDB Atlas, GridFS | [Live Demo](https://medguard-bice.vercel.app/) · [Source](https://github.com/hemu1196/MedGuard) |
+| **[openenv-sql-agent](https://github.com/hemu1196/openenv-sql-agent)** | OpenEnv-compatible multi-turn SQL Data Analyst environment (Meta Hackathon) evaluating iterative database exploration and query execution. | Python, OpenEnv, FastAPI, SQLite, OpenAI SDK, Docker | [Source](https://github.com/hemu1196/openenv-sql-agent) |
 
-**Project: Agentic AI Safety Monitoring with Construction Risk Analytics**
+### More Engineering & Academic Repositories
 
-- Exploring computer vision and machine learning for construction-site safety monitoring.
-- Developing intelligent safety-monitoring and risk-analysis workflows.
-- Working with AI-driven decision support and dashboard visualization.
-- Applying AI techniques to identify hazards, monitor PPE compliance, and prioritize safety risks.
-
-**Technologies:** Python, Computer Vision, Machine Learning, Agentic AI, React.js, Streamlit.
-
-### 💻 Web Development Intern — LaunchED Global (NASSCOM Collaboration)
-
-- Developed responsive and interactive web applications.
-- Gained practical experience in frontend development and debugging.
-- Worked with Git, GitHub, and modern web development practices.
-
----
-
-## 🚀 Featured Projects
-
-### 🏥 1. MEDGUARD AI — Healthcare & Emergency Assistance
-
-A cross-platform healthcare and emergency assistance application built using Flutter and Dart.
-
-**Key Features**
-- Emergency SOS with real-time location sharing.
-- AI-powered health assistant with offline fallback.
-- Medication and appointment management.
-- Nearby hospital discovery using OpenStreetMap.
-- Digital Health Vault and wellness tracking.
-- Firebase-powered authentication and data management.
-
-**Technologies:** Flutter • Dart • Firebase • Gemini AI • REST APIs • MongoDB • OpenStreetMap
-
-🔗 [GitHub Repository](https://github.com/hemu1196/MedGuard)
-
-### 🦺 2. Agentic AI Safety Monitoring with Construction Risk Analytics
-
-An intelligent construction-site safety monitoring platform designed to identify hazards, monitor PPE compliance, assess risks, and support safety-related decision-making.
-
-**Key Features**
-- Computer vision-based hazard and PPE monitoring.
-- Worker tracking and safety-rule evaluation.
-- Construction risk assessment and prioritization.
-- Intelligent alerts and corrective-action recommendations.
-- Dashboard-based safety analytics and visualization.
-
-**Technologies:** Python • OpenCV • YOLO • Machine Learning • Agentic AI • Streamlit • React.js • Unreal Engine
-
-*Developed as part of Infosys Springboard Internship 7.0.*
-
-### 🎟️ 3. EventHub — Event Registration & Management Platform
-
-A full-stack event management platform designed to simplify event registration, online payments, ticket generation, and check-in.
-
-**Key Features**
-- Event registration and management.
-- Online payment integration.
-- Automated PDF ticket generation.
-- Responsive user interfaces.
-- Backend database integration.
-
-**Technologies:** React.js • JavaScript • Tailwind CSS • Supabase • Razorpay • jsPDF • Vercel
-
-### 📱 4. LifeLink — Application Development Project
-
-A software development project focused on building a practical digital solution with an emphasis on application development and user experience.
-
-🔗 [GitHub Repository](https://github.com/hemu1196/LifeLink)
-
-### 💻 Other Projects
-
-| Project | Description | Technologies |
+| Repository | Summary | Stack |
 |---|---|---|
-| Attendance Management System | Digital attendance tracking and management | HTML, CSS, JavaScript |
-| University Management System | Role-based student, teacher, and admin management | Java, OOP |
-| Hotel Management System | Booking, billing, and customer management | Python, MySQL |
-| Netwalk Puzzle Game | Interactive puzzle using graph algorithms | Python, Tkinter, DSA |
-| Autonomous Obstacle Detection Vehicle | IoT-based obstacle detection and navigation | C, Arduino, NodeMCU |
+| [Healthcare-Insurance-Cost-Prediction](https://github.com/hemu1196/Healthcare-Insurance-Cost-Prediction) | Cost regression, patient risk classification, and clustering analytics notebooks with Streamlit UI | Python, scikit-learn, Jupyter, Streamlit |
+| [FixNora](https://github.com/hemu1196/FixNora) | Doorstep repair marketplace *(in progress)* with Flutter + Supabase migrations/RLS and legacy FastAPI backend | Flutter, Dart, Supabase, PostgreSQL |
+| [Monthly-Expense-Invoice-Generator](https://github.com/hemu1196/Monthly-Expense-Invoice-Generator) | Offline-first PWA (**EXPENSIA**) with IndexedDB, BroadcastChannel tab sync, live A4 invoices, and 8/8 passing JS test suites | HTML, CSS, Vanilla JS, PWA |
+| [netwalk-puzzle-game](https://github.com/hemu1196/netwalk-puzzle-game) | Graph-theory NetWalk game implementing DFS, Kruskal+DSU, Prim spanning trees, BFS power flow, and AI opponents | Python, Streamlit, Tkinter, DSA |
+| [eventHub](https://github.com/hemu1196/eventHub) | Responsive college event catalog and ticketing UI with downloadable PDF tickets, Supabase mode, and offline demo fallback | React 19, Vite, Tailwind v4, jsPDF |
+| [Hotel_Management_System_PY](https://github.com/hemu1196/Hotel_Management_System_PY) | CLI hotel reservation system (**StayEase**) using CSV persistence (`bookings.txt`), GST billing, optional ReportLab PDFs, and unit tests | Python 3, CSV, unittest |
+| [UniversityManagmentSystem_java](https://github.com/hemu1196/UniversityManagmentSystem_java) | Layered OOP university console application (**Academic Nexus**) with Admin, Faculty, and Student flows | Java, OOP |
+| [Attendance-Management-System](https://github.com/hemu1196/Attendance-Management-System) | Client-side attendance tracker (**UniAttend**) with 75% shortage calculator and `localStorage` persistence | HTML, CSS, JavaScript |
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-### Programming Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-</p>
-
-### Web & Mobile Development
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-</p>
-
-### AI, Machine Learning & Data Science
-
-<p>
-  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-</p>
-
-### Databases, Cloud & Development Tools
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-</p>
+| Area | Technologies |
+|---|---|
+| **Languages** | Java, Python, TypeScript, JavaScript, Dart, C, C++, SQL |
+| **Backend & Data** | Spring Boot, FastAPI, Node.js, Express, PostgreSQL, SQLAlchemy, Alembic, Flyway, MongoDB Atlas (GridFS), Redis, Apache Kafka, SQLite, Supabase |
+| **Frontend & Mobile** | React, Next.js, Vite, Tailwind CSS, Flutter, HTML5, CSS3, Recharts, Cytoscape.js, Leaflet |
+| **AI / ML & CV** | scikit-learn, OpenAI Whisper, Google Gemini API, OpenCV, Streamlit, Jupyter, OpenEnv |
+| **Tooling & Testing** | Git, GitHub Actions, Docker, Docker Compose, Pytest, Playwright, JUnit, Flutter Test, FFmpeg, Vercel, Render |
 
 ---
 
-## 🏆 Certifications & Achievements
+## Interests
 
-- 🥇 **NPTEL Programming in Java — 92% (Elite + Gold)**, IIT Kharagpur.
-- Infosys Springboard — Java Tech Stack.
-- Microsoft — Business Analytics with Excel.
-- Microsoft Learn — Azure Data Engineering.
-- Google / IBM — Generative AI & AI Foundations.
-- British Airways — Data Science Job Simulation (Forage).
-- Deloitte — Data Analytics Job Simulation (Forage).
-- 💡 Solved 100+ problems on CodeChef and participated in competitive programming contests.
-
-----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=hemu1196&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=BC8CFF&currStreakLabel=58A6FF"
-    width="70%"
-    alt="GitHub Contribution Streak"
-  />
-</p>
-
----
-## 💡 Areas of Interest
-
-- Artificial Intelligence & Machine Learning
-- Agentic AI and Computer Vision
-- Full-Stack Web Development
-- Mobile Application Development
-- Data Structures & Algorithms
-- Software Engineering and System Design
+- Software Engineering & Backend Architecture
+- Distributed Systems & Applied Data Structures/Algorithms
+- Full-Stack Web & Cross-Platform Application Development
+- Applied AI/ML, Agentic Workflows & Computer Vision
 
 ---
 
-<p align="center">
-  <b>Building Solutions. Learning Continuously. Growing Through Code. 🚀</b>
-</p>
+## Connect
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
-</p>
+- **Portfolio:** https://hemu1196.github.io/hem-portfolio/
+- **LinkedIn:** https://www.linkedin.com/in/hemachandra-pinjala/
+- **GitHub:** https://github.com/hemu1196
+- **Email:** hemachandra1196@gmail.com
