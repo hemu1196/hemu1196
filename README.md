@@ -1,4 +1,5 @@
-# Hemachandra Pinjala | Software Developer | AI/ML & Full-Stack Engineering
+# Hemachandra Pinjala 
+# Software Developer | AI/ML & Full-Stack Engineering
 
 B.Tech Computer Science and Engineering undergraduate at **Amrita Vishwa Vidyapeetham, Coimbatore** (graduating **2028**).
 
